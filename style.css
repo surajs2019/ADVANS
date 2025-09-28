@@ -140,23 +140,8 @@ a:hover {
   /* transition: all .5s ; */
 }
 
-  /* .text > a {
-  margin: 0%;
-  padding: 0%;
-  }
-  .text>h1{
-    font-size: 15px;
-    text-align: center;
-    margin: 0%;
-  padding: 0%;
-  }
-  .text>p{
-    margin: auto;
-    padding: 0px;
-    display: block;
-    text-align: center;
-  } */
-}
+ 
+
 @keyframes btn{
   0%{
     /* background-image: linear-gradient(red, yellow,green); */
@@ -307,8 +292,7 @@ a:hover {
   font-size: 45px;
   background: linear-gradient(to left, rgb(234, 0, 255), rgb(68, 0, 255));
   margin: 0px;
-
-  -webkit-background-clip: text;
+ 
   color: transparent;
 }
 .box > div >div> h1 {
@@ -665,11 +649,7 @@ justify-content: space-around;
 margin: 20px;
 
 }
-.icone>div>div{
-  /* padding: 10px; */
- 
- 
-}
+
 .icone>div>div>img{
   padding: 17px;
   width: 10%;
@@ -1061,13 +1041,7 @@ animation-iteration-count: infinite;
     border-top: 1px solid white;
   }
 }
-.footer-box>div{
-  /* width: 25%; */
-}
-.icon>{
-  /* width: 50%; */
- 
-}
+
 .icon>p{
   text-transform: uppercase;
   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
@@ -1093,17 +1067,13 @@ animation-iteration-count: infinite;
     color: white;
     /* margin: 25px; */
   }
-  .our>h1{
-    /* font-size: 25px; */
-  }
+  
   .our>ul{
     text-transform: uppercase;
     list-style: none;
    
   }
-  .our>ul>li{
-    /* margin: 8px; */
-  }
+ 
   .our>ul>li>a{
     background-color: rgba(255, 255, 255, 0);
     text-decoration: none;
@@ -1113,15 +1083,3 @@ animation-iteration-count: infinite;
   
 
 
-@media (max-width: 768px){
-  .new{
-    /* margin: 25px; */
-  }
-  .new>h1{
-    /* font-size: 25px; */
-  }
-  .new>input{
-    /* padding:15px 18px; */
-  
-  }
-}
